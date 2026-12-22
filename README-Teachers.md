@@ -1,6 +1,6 @@
 # Awaaz Lab: a guide for teachers
 
-App link: (add your link here)
+App link: https://animated-chimera-0caad8.netlify.app
 
 ---
 
