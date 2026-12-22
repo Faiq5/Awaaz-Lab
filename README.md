@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36736085/README.md)
-
 # Awaaz Lab
 
 A free, mobile-first English pronunciation trainer for speakers of Urdu, Punjabi, Saraiki and Pashto,
