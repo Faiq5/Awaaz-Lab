@@ -3,7 +3,7 @@
 A free, mobile-first English pronunciation trainer for speakers of Urdu, Punjabi, Saraiki and Pashto,
 built for university students in Pakistan.
 
-**Open the app:** (add your link here)
+**Open the app:** https://animated-chimera-0caad8.netlify.app
 
 **Teachers:** start with the [teacher's guide](README-Teachers.md).
 
